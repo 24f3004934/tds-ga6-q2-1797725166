@@ -1,0 +1,8 @@
+import requests
+import json
+import re
+
+# Instructions and python script to fetch the chart data and submit it automatically.
+# 1. Fetch the chart page URL and locate the SVG or data elements.
+# 2. Parse the exact revenue for all 12 dates.
+# 3. Post the JSON object with assignment and values to the grading endpoint.
